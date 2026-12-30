@@ -1,0 +1,1 @@
+27175129 error=23514 -- intended: loans_biu_trg rejects lending a reference-only book

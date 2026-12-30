@@ -1,0 +1,2 @@
+5b6c0947 error=23514 -- the UPDATE inside the savepoint fails on purpose and is rolled back to it
+7ecbecb6 error=U6001 -- the last CALL shows the refusal of a transfer from a location without stock

@@ -1,0 +1,2 @@
+56a8512e pg>=17 -- pg_stat_checkpointer is new in PostgreSQL 17
+02507779 pg>=16 -- pg_stat_io is new in PostgreSQL 16

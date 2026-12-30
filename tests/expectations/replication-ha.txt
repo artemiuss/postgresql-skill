@@ -1,0 +1,4 @@
+cf32bda2 pg>=19 error=55000 -- WAIT FOR LSN (new in 19) runs on a standby; the test server is a primary
+4d4a8110 error=55000 -- pg_promote() runs on a standby; the test server is a primary
+698d40d6 pg>=19 -- FOR ALL TABLES EXCEPT and FOR ALL SEQUENCES are new in 19
+2e39a3d3 skip -- needs a reachable publisher

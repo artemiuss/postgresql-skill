@@ -1,0 +1,1 @@
+d1fa3526 pg>=18 -- WITHOUT OVERLAPS temporal primary keys are new in PostgreSQL 18

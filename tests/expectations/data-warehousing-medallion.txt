@@ -1,0 +1,2 @@
+df401eaf pg>=16 -- pg_input_is_valid() and pg_input_error_info() are new in PostgreSQL 16
+362d4f08 pg>=18 -- WITHOUT OVERLAPS (temporal primary keys) is new in PostgreSQL 18

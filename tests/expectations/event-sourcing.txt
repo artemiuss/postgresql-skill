@@ -1,0 +1,1 @@
+19a057d7 error=3F000 -- pg_cron schedule; the cron schema exists only in the cron.database_name database

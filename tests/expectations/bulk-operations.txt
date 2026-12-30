@@ -1,0 +1,3 @@
+dd49ae79 pg>=17 -- COPY ON_ERROR and LOG_VERBOSITY are new in 17
+55f670f2 pg>=18 -- RETURNING old/new is new in 18
+08c6b331 pg>=17 -- MERGE ... NOT MATCHED BY SOURCE and MERGE RETURNING are new in 17

@@ -1,0 +1,2 @@
+b66e0d6f isolate -- installs a demonstration rule on data.loans; rolled back so later inserts are not logged twice
+ab3217fa error=42702 -- shows the ambiguous parameter/column reference error

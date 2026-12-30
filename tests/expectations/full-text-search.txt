@@ -1,0 +1,1 @@
+4a1c6866 error=F0000,42704 -- needs kitchen_synonyms.syn in the server's tsearch_data directory: CREATE TEXT SEARCH DICTIONARY fails with F0000, so the ALTER MAPPING that uses it fails with 42704

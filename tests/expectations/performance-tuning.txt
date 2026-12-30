@@ -1,0 +1,1 @@
+ad40a354 pg>=16 -- EXPLAIN (GENERIC_PLAN) is 16+

@@ -1,0 +1,1 @@
+cefae562 error=42712 -- shows the error extra_errors raises for a shadowed variable

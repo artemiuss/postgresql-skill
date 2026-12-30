@@ -1,0 +1,3 @@
+7863fdca error=42883 -- the last statement shows that a text value is not compared with bigint
+3bb0a1c3 error=U5010 -- shows the error the procedure raises for an unknown parcel
+1cfa6105 error=23503 -- the FK violation is intended: the savepoint recovers from it

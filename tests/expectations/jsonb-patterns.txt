@@ -1,0 +1,2 @@
+708631bc pg>=17 -- IS JSON is 16+, JSON_VALUE and JSON_TABLE are 17+
+820e4e1f needs=pg_jsonschema -- third-party extension, not in the official images

@@ -1,0 +1,1 @@
+8c01f3e1 pg>=19 -- IGNORE NULLS for window functions is new in 19

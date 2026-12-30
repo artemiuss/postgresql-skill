@@ -1,0 +1,4 @@
+e38db86f pg>=19 -- pg_stat_autovacuum_scores is new in PostgreSQL 19 (text says 19+)
+6242cc52 pg>=19 -- pg_get_multixact_stats() is new in PostgreSQL 19 (text says 19+)
+323a59ef pg>=19 -- REPACK command is new in PostgreSQL 19 (text says 19+)
+c2911c5e pg>=16 -- pg_stat_user_indexes.last_idx_scan is new in PostgreSQL 16 (text says 16+)

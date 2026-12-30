@@ -1,0 +1,1 @@
+9fdbf49b pg>=18 -- uuidv7(), virtual generated columns and RETURNING old/new are 18+

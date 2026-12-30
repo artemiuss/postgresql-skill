@@ -1,0 +1,2 @@
+facf3535 error=U8001 -- shows the checksum guard rejecting an edited, already applied migration
+8cf850c4 skip -- psql script: reads migration files from disk with \set and backticks

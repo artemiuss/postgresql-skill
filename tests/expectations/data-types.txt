@@ -1,0 +1,3 @@
+31954954 pg>=18 -- uuidv7() is new in 18
+ffa40af8 pg>=18 -- WITHOUT OVERLAPS temporal keys are new in 18
+90cd572c pg>=18 -- VIRTUAL generated columns are new in 18

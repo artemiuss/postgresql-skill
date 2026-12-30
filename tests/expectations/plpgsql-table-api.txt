@@ -1,0 +1,2 @@
+fe48620b error=23514 -- intended: the status trigger rejects checked_in -> booked
+6c3b86b6 pg>=18 -- RETURNING old/new is 18+

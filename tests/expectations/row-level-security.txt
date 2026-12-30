@@ -1,0 +1,2 @@
+41e7a3db error=42501 -- intended: an admin of one workspace is refused for another
+0d4a34c4 error=42501 -- intended: the restrictive workspace fence rejects the new row
